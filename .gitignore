@@ -11,6 +11,17 @@
 *.sln.docstates
 *.env
 
+## Ignore Visual Studio build output and temporary directories
+
+# Ignore the 'bin' directory and its contents
+**/bin/
+
+# Ignore the 'obj' directory and its contents
+**/obj/
+
+# Ignore the '.vs' directory and its contents
+.vs/
+
 # User-specific files (MonoDevelop/Xamarin Studio)
 *.userprefs
 
